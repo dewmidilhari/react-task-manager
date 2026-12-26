@@ -1,62 +1,88 @@
 # My Task Manager
+![CI Pipeline](https://github.com/dewmidilhari/react-task-manager/actions/workflows/ci.yml/badge.svg)
 
-A simple and responsive task management web application built with React.js.
+A simple, responsive, and user-friendly task management web application built with React.js.
 
-## About the Project
+## 🚀 Live Demo
 
-My Task Manager helps users organize and manage their daily tasks easily. Users can create, update, delete, search, and track tasks in one place.
+**[View Live Application](https://react-task-manager-jade.vercel.app/)**
 
-## Features
+## 📌 About the Project
 
-- Add new tasks
+My Task Manager is a frontend web application designed to help users organize and manage their daily tasks efficiently.
+
+Users can create, update, delete, search, filter, and track their tasks through a clean and easy-to-use interface.
+
+## ✨ Features
+
+- Create new tasks
 - Edit existing tasks
 - Delete tasks
 - Mark tasks as completed
-- Search tasks
-- Filter tasks by status
+- Search tasks by name
+- Filter tasks by status (All, Pending, Completed)
 - Set task priorities (High, Medium, Low)
-- Add due dates
+- Add due dates to tasks
 - Track task completion progress
 - Dark Mode and Light Mode
 - Save tasks using Browser Local Storage
 - Overdue task alerts
+- Responsive user interface
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - React.js
-- JavaScript
+- JavaScript (ES6+)
 - HTML5
 - CSS3
 - Vite
-- Git & GitHub
+- Git
+- GitHub
 - Browser Local Storage
 
-## Installation and Setup
+## ⚙️ Installation and Setup
 
-1. Clone the repository:
+Follow these steps to run the project locally.
 
-   `git clone https://github.com/dewmidilhari/react-task-manager.git`
+**1. Clone the repository**
 
-2. Open the project folder:
+```bash
+git clone https://github.com/dewmidilhari/react-task-manager.git
+```
 
-   `cd react-task-manager`
+**2. Navigate to the project folder**
 
-3. Install dependencies:
+```bash
+cd react-task-manager
+```
 
-   `npm install`
+**3. Install dependencies**
 
-4. Start the development server:
+```bash
+npm install
+```
 
-   `npm run dev`
+**4. Start the development server**
 
-5. Open the local URL shown in your terminal.
+```bash
+npm run dev
+```
 
-## Project Type
+**5. Open the local URL**
+
+Open the URL displayed in your terminal in a web browser.
+
+## 📂 Project Type
 
 Frontend Web Application
 
-## Author
+## 👩‍💻 Author
 
 **H. Dewmi Dilhari**
 
-GitHub: [@dewmidilhari](https://github.com/dewmidilhari)
+- GitHub: [dewmidilhari](https://github.com/dewmidilhari)
+- Live Demo: [My Task Manager](https://react-task-manager-jade.vercel.app/)
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository!

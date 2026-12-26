@@ -111,7 +111,6 @@ function App() {
   totalTasks === 0
     ? 0
     : Math.round((completedCount / totalTasks) * 100);
-    const [sortBy, setSortBy] = useState("default");
 
   const filteredTasks = tasks.filter((item) => {
     const matchesSearch = item.title
