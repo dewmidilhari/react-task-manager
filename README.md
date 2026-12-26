@@ -1,4 +1,5 @@
 # My Task Manager
+![CI Pipeline](https://github.com/dewmidilhari/react-task-manager/actions/workflows/ci.yml/badge.svg)
 
 A simple, responsive, and user-friendly task management web application built with React.js.
 
